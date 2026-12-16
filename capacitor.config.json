@@ -1,0 +1,8 @@
+﻿{
+  "appId": "com.sapsan.hype",
+  "appName": "Sapsan Hype",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
